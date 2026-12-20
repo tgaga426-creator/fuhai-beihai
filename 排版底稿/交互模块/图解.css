@@ -1,0 +1,147 @@
+html:has(dialog[open]){overflow:hidden;overflow-anchor:none}
+.localView{color:var(--paper);background:var(--sea);border:0;margin:auto;padding:0;width:min(1100px,92vw);max-height:90dvh;overscroll-behavior:contain;box-shadow:0 15px 60px #14294755}
+.localView::backdrop{background:#09264199;backdrop-filter:blur(3px)}
+.localView .exitView{display:block;position:sticky;top:0;z-index:8;text-align:right;width:100%;padding:9px 22px;background:#254e80;color:#fff3d9;font-size:15px}
+.localView .scene4{width:100%}
+.localView>.atlas,.localView>.voy,.localView>.evidence{padding:32px 5%}
+.localView .dataBars{padding:40px 0}
+.localView #bars{width:90%}
+#s1 .geo4,#s1>.geoBody+section,#s8>section,#s9>section,#s10>section{display:none}
+article .vizBlock{padding:34px 8%;background:#fbf6e9;color:#214f7e;display:block;border-top:1px solid #24588b22}
+.vizBlock h2{margin:0 0 20px;font-size:clamp(20px,1.65vw,28px);font-weight:500}
+.vizBlock .draw{display:grid;grid-template-columns:repeat(var(--count,2),minmax(0,1fr));gap:3vw;align-items:center;margin:12px 0 22px}
+.draw>div{display:flex;align-items:center;gap:1.2vw}
+.draw svg,.draw .sign{width:clamp(90px,10vw,165px);flex:none;display:block}
+.draw em{font-style:normal;display:block;font-size:clamp(19px,1.6vw,26px);line-height:1.6}
+.draw small,.vizBlock small,.vizBlock summary{font-size:14px;line-height:1.65}
+.vizBlock details{margin-top:14px;font-size:15px}
+.vizBlock summary{cursor:pointer;color:#386697;width:fit-content}
+.vizBlock details[open] summary{margin-bottom:16px}
+.vizBlock .measure{margin:16px 0}
+.vizBlock .measure>div{height:15px!important}
+.vizBlock .measure span:last-child{background:#d29854!important;opacity:1!important}
+.vizBlock .seat{display:flex;align-items:center;justify-content:center;gap:2vw;margin:18px 0}
+.vizBlock .seat span{display:flex;align-items:center;width:min(75%,820px);justify-content:center}
+.vizBlock .seat svg{max-width:150px;min-width:0;flex:1}
+.vizBlock .seat button{font-size:28px;border:1px solid #2a5b893d;border-radius:50%;width:46px;height:46px;line-height:1}
+.vizBlock .seat button:disabled{opacity:.25}
+.vizBlock output{display:block;text-align:center;font-size:19px}
+.vizBlock .unit{font-size:14px;margin-top:8px}
+.voy .path span{flex-direction:column;position:relative;gap:7px}
+.voy .path span+span:before{position:absolute;left:-1em;top:28%;font-size:28px}
+.voy .path span svg{width:min(150px,14vw);height:auto}
+.voy .path{margin:12px 0}
+@media(max-width:950px){.vizBlock .draw{grid-template-columns:1fr 1fr}.draw svg{width:80px}.draw>div{gap:8px}}
+/* 主图 → 专题图表 → 注释与出处 */
+article.illustrated>:is(section,.geo4),article .resting,article [hidden]{display:none!important}
+article.illustrated{background:#507db8}
+.illustrated .scene4>button:is(:hover,.lit,.sel,.on,.flat:hover){box-shadow:none;background:transparent}
+.scene4>button:not(.flat):is(:hover,.lit,.sel):after{background:#fff7cb;box-shadow:0 0 0 6px #fac37266,0 0 0 10px #fcd28f33}
+.scene4>button:focus-visible{outline:1px dashed #ffe9b5;outline-offset:2px}
+.illustrated .scene4 .flat:focus:not(:focus-visible){outline:none}
+.scene4 .tip,.scene4 button:not(:focus-visible){outline:0}
+.scene4 .label4{font-size:clamp(13px,1.05cqw,17px)}
+.inside{position:absolute;left:41.8%;top:33.3%;width:23%;height:39%;clip-path:inset(0 100% 0 0 round 5%);transition:clip-path .85s cubic-bezier(.25,.75,.22,1);overflow:hidden;border-radius:6%}
+.inside img{width:100%;height:100%}
+.uncovered .inside{clip-path:inset(0 0 0 0 round 5%)}
+.uncovered .flat{background:#507ebc!important;font-size:1.85cqw;border-radius:0;border-bottom:1px solid}
+#s2 .inside~button:not(.flat){z-index:1}
+.scene4 .card4{z-index:6}
+.scene4 .dayText,.scene4 .townRead,.scene4 .monthRead{position:absolute;top:88%;left:13%;width:74%;text-align:center;background:#507db8;padding:1cqw;font-size:1.3cqw;line-height:1.6}
+.scene4 .monthRead{left:65%;top:34%;width:31%;text-align:left;padding:0;font-size:1.13cqw;background:none;display:flex;gap:1cqw}
+.monthRead b{white-space:nowrap}
+.scene4 .townRead{top:79%;background:none}
+.scene4 .townRead b,.monthRead b,.scene4 .dayText b{color:#ffda97}
+#s5 .liveClock{border-radius:50%;touch-action:none;cursor:grab}
+#s5 .liveClock:before{content:'';position:absolute;inset:-1%;border-radius:50%;background:conic-gradient(from var(--turn),#ffe0a5 0 2deg,transparent 2deg 332deg,#ffde9955 348deg,#ffde99);mask:radial-gradient(closest-side,transparent 95%,black 96%)}
+#livelihood .scene4 button.flat.sel{background:#ffe4a52e;border-bottom:2px solid #ffda94;border-radius:25%}
+.chapTabs{display:flex;background:#fbf6ea;padding:20px 8% 0;gap:3vw;color:#466581;font-size:15px;border-bottom:1px solid #284c711f}
+.chapTabs button{padding:4px 0 13px;border-bottom:2px solid transparent}
+.chapTabs button[aria-pressed=true]{color:#143e68;border-color:#cb8851;font-weight:600}
+.illustrated .vizBlock,.illustrated .voy,.illustrated .atlas{padding:clamp(30px,4vw,80px) 8%}
+.illustrated :is(.vizBlock,.voy,.atlas) h2{font-size:clamp(23px,2vw,36px);font-weight:500;line-height:1.45;margin:0 0 1.5vw}
+.illustrated :is(.vizBlock,.voy,.atlas) p{font-size:16px;max-width:38em;line-height:1.9}
+.illustrated .vizBlock strong{font-size:clamp(26px,2.45vw,45px);font-weight:400;display:block}
+.illustrated .vizBlock small,.illustrated .notes,.illustrated .geoFoot,.illustrated footer{font-size:13px;letter-spacing:.035em}
+.illustrated .vizBlock details,.illustrated footer,.illustrated .shelf{border-top:1px solid #456b8b25}
+.illustrated .vizBlock details{padding-top:12px}
+.illustrated .shelf{padding:15px 8%;background:#f7f4ea}
+.illustrated .shelf .intro small{display:none}
+.illustrated .shelf .intro b{display:block;font-size:17px;font-weight:500}
+.illustrated .shelf .piece{font-size:14px}
+.illustrated footer{background:#f7f4ea;padding:0 8%}
+.folioLead,.records,.paired,.trips,.fleetChart,.shoreGraph{display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:5%;margin-bottom:24px}
+.folioLead{grid-template-columns:35% 60%}
+.folioArt{width:100%;display:block}
+.weaveRatio,.grain{display:flex;gap:3px;height:33px;transform:skew(-14deg);margin:5px 6px}
+.weaveRatio span,.grain span{flex:1;background:#cb9054}
+.weaveRatio .seaInk,.grain .seaInk{background:#3e71a8}
+.grain{transform:none;gap:2px;height:23px}
+.grain span{background:#bed0dd}
+.ratioLine{display:flex;align-items:baseline;gap:12px;margin-top:14px}
+.fleetChart{grid-template-columns:34% 61%}
+.legend{margin:22px 0 7px;font-size:14px}
+.legend span:before{content:'●　';color:#3d79b5}
+.legend span+span:before{color:#cd8946}
+.trips{border-top:1px solid #274d7730;padding-top:17px;margin-bottom:10px}
+.trips em,.paired em{display:block;font-style:normal;font-size:22px}
+#s9 .evidence .folioArt{max-height:400px;object-fit:contain;background:#507db8}
+.paired{margin-top:18px;text-align:center;font-size:14px}
+.shoreGraph{grid-template-columns:24% 42% 24%}
+.customs{display:grid;grid-template-columns:38% 1fr;gap:10px 6%;align-items:center}
+.customs>.things{display:none}
+.customs .customPlate{grid-column:1;grid-row:1/6;text-align:center}
+.customs .customPlate svg{width:90%;height:200px}
+.customs>:not(.customPlate){grid-column:2}
+.customs .choices{grid-row:2}
+.customs h2{grid-row:3;margin:0!important}
+.incense{width:100px;height:45px;margin:120px auto 25px;background:repeating-linear-gradient(90deg,#245787 0 3px,#5284b7 3px 5px);border-radius:5px 5px 45px 45px;display:flex;justify-content:center;gap:16px;border-top:5px solid #be8750}
+.incense span{width:3px;height:95px;transform:translateY(-97px);background:#955938;border-top:6px solid #efaa53}
+@keyframes growLayer{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+@keyframes fillData{from{clip-path:inset(0 100% 0 0)}to{clip-path:inset(0)}}
+@keyframes hotwave{50%{box-shadow:0 0 0 7px #ffe8a133}}
+@media(prefers-reduced-motion:no-preference){
+.watching .shoreGraph g{animation:roofLight .6s both;animation-delay:calc(var(--i)*45ms)}
+.watching :is(.weaveRatio,.grain,.ribbons){animation:fillData 1.25s ease both}
+.watching .path span,.watching .seat svg,.watching .customPlate svg,.scene4 .card4:not([hidden]){animation:growLayer .45s both}
+.watching .path span:nth-child(2),.watching .seat svg:nth-child(2){animation-delay:.15s}
+.watching .path span:nth-child(3),.watching .seat svg:nth-child(n+3){animation-delay:.3s}
+.scene4.watching>button:not(.flat):hover:after{animation:hotwave 1.65s infinite}
+}
+@media(prefers-reduced-motion:reduce){.inside{transition:none}}
+.traces{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;fill:none;stroke:#ffdf98;stroke-width:2;opacity:0}
+.liveClock svg{width:100%;height:100%;pointer-events:none}
+.scene4 .liveClock:before{display:none}
+.scene4 .dayText{background:linear-gradient(90deg,transparent,#517eb8 20%,#517eb8 80%,transparent)}
+#s3.illustrated>section{display:flex!important}
+#s3.illustrated>.voy{display:none}
+#s3 .localView .voy{display:block}
+#s3.illustrated>section small{display:none}
+#s3 .scene4 .card4{z-index:9}
+#s2 .uncovered .flat{z-index:1}
+#s6 .customPlate svg{max-width:340px}
+#s6 .customs .things{display:none}
+#s6 .customs .notes{opacity:.8}
+#s6 .customs .choices button[aria-pressed=true]{font-weight:600}
+@keyframes inkSteam{0%{transform:translateY(0);opacity:0}30%{opacity:.75}100%{transform:translateY(-52px);opacity:0}}
+@keyframes sailPath{0%{stroke-dashoffset:0;opacity:0}15%,80%{opacity:1}100%{stroke-dashoffset:-1100;opacity:0}}
+@keyframes portRipple{0%{opacity:.9;transform:scale(.7)}100%{opacity:0;transform:scale(3)}}
+@keyframes coastLine{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}
+@media(prefers-reduced-motion:no-preference){
+.watching .traces{opacity:1}
+.watching .trails{stroke-dasharray:34 1100;stroke-width:4;stroke-linecap:round;animation:sailPath 6s ease-in-out var(--delay) infinite}
+.watching .steam{stroke:#fff5df;animation:inkSteam 4s ease var(--delay) infinite}
+.watching :is(.lastWave,.pulsePort){transform-box:fill-box;transform-origin:center;animation:portRipple 5.7s ease-out var(--delay,0s) infinite}
+.watching .measureDraw{stroke-dasharray:1;animation:coastLine 1.4s var(--delay) ease both}
+.watching :is(.townRead,.monthRead,.dayText) b{display:inline-block;animation:growLayer .28s ease}
+}
+#s4 .dataBars .action{margin-bottom:22px;border-bottom:1px solid}
+#s4 .dataBars .tip{display:none}
+#s4 .dataBars{padding-bottom:42px}
+#s5 .liveClock svg{transform:scale(1.02)}
+@media(max-width:1150px){
+.illustrated .vizBlock,.illustrated .voy,.illustrated .atlas{padding-inline:5%}
+.illustrated .shelf{padding-inline:5%}
+.fleetChart{grid-template-columns:30% 65%}
+.illustrated .vizBlock strong{font-size:24px}
+}

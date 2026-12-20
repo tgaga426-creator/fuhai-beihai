@@ -1,0 +1,76 @@
+body{--sea:#507db8}
+#tone,.landing nav,.illustrated>header,.illustrated>figure,.landing #s0>section{display:none}
+.illustrated:not(#s0){display:block;min-width:0}
+html.landing #s0{display:grid;height:100dvh;grid-template-rows:1fr;place-items:center;background:#537fb6}
+.scene4{position:relative;width:min(100%,178vh);aspect-ratio:1672/941;margin:auto;isolation:isolate;color:#fff4db;container-type:inline-size}
+#s0 .scene4{width:min(100vw,177.68dvh)}
+.scene4>img{width:100%;height:100%;position:absolute;inset:0;pointer-events:none}
+.illustrated:not(#s0) .scene4{clip-path:inset(7% 0 0);margin-top:-3.4vw}
+.illustrated:not(#s0){overflow:clip;scroll-margin-top:68px}
+.illustrated:not(#s0) .scene4{margin-top:0}
+.illustrated:not(#s0) .scene4:before{content:'';position:absolute;inset:0 0 auto;height:8%;background:var(--sea);z-index:1}
+.scene4 button{position:absolute;transform:translate(-50%,-50%);border-radius:50%;padding:0;line-height:1.4}
+.scene4 button:hover,.scene4 button:focus-visible,.scene4 button.lit,.scene4 button.sel{box-shadow:0 0 0 1px #ffe5a8,0 0 24px #ffe5a849;background:#ffda8122}
+.scene4 button:after{content:"";position:absolute;left:50%;top:50%;width:7px;height:7px;transform:translate(-50%,-50%);background:#ffdc92;border:1px solid #fff5d8;border-radius:50%;box-shadow:0 0 0 5px #ffe5a833}
+.scene4 button.flat{border-radius:30px}
+.scene4 .flat:after{display:none}
+.scene4 .action{border:0}
+.scene4 .label4{position:absolute;transform:translate(-50%,-120%);background:#214d7c;color:#ffefd8;white-space:nowrap;padding:3px 12px;font-size:14px;pointer-events:none;z-index:2}
+.scene4 .card4{position:absolute;z-index:3;width:min(310px,35%);color:#204969;background:#fffaec;padding:17px 22px;box-shadow:0 12px 36px #17365944;font-size:15px;line-height:1.65}
+.card4 b{font-size:19px}.card4 p{margin:7px 0;white-space:normal}.scene4 .card4 button{position:static;transform:none;border-radius:0;text-decoration:underline}.card4 button:after{display:none}.card4 button:first-child{float:right;font-size:20px}
+.piece.lit{background:#f4dfb0;outline:1px solid #b89257}
+.ring4{pointer-events:none;position:absolute;border:1px solid #ffefc9;border-radius:50%;width:10%;height:4%;animation:wake4 3s infinite ease-out}
+@keyframes wake4{from{opacity:1;transform:scale(.3)}to{opacity:0;transform:scale(2.2)}}
+.float4{animation:bob4 6s ease-in-out infinite;transform-origin:50% 70%}
+@keyframes bob4{50%{transform:translateY(-.5%) rotate(.38deg)}}
+.seaLines{position:absolute;bottom:0;width:100%;height:25%;pointer-events:none}
+.seaLines path{stroke-dasharray:120 600;animation:current4 14s linear infinite}
+@keyframes current4{to{stroke-dashoffset:-1440}}
+#s3 .scene4 img{transition:filter .7s}
+#s3 .scene4[data-hour="0"] img{filter:sepia(.18) brightness(1.09)}
+#s3 .scene4[data-hour="2"] img{filter:brightness(.69) saturate(1.25)}
+#s3 .scene4 button[aria-pressed=true]{box-shadow:0 0 0 1px #ffe6a4;background:#ffda8126}
+#s3 .scene4 .needle{position:absolute;width:2.1%;aspect-ratio:1;border-radius:50%;border:2px solid #ffe2a0;top:93.5%;transform:translate(-50%,-50%);transition:left .55s;pointer-events:none}
+#s3 .scene4:after{content:'';position:absolute;bottom:4.9%;left:21%;width:58%;height:3.1%;background:linear-gradient(90deg,#507db8,#5582bd,#507db8);pointer-events:none}
+#s3 .needle,#s3 .scene4 button.flat{z-index:2}
+#s3 .needle:before{content:'';position:absolute;inset:16%;background:#ffe5a0;border-radius:50%}
+#s3 .scene4 .rail{position:absolute;z-index:1;top:93.5%;left:22%;width:56%;border-top:1px solid #fff1d1}
+#s3 section strong{max-width:65%}
+#s1 .atlas{scroll-margin-top:76px}
+#s1 .geo4{padding:26px 9%;font-size:18px;max-width:1100px;line-height:2}
+.illustrated .shelf{min-width:0}
+@media(prefers-reduced-motion:reduce){.scene4 *{animation:none!important;transition:none!important}}
+.scene4 .layers4{position:absolute;left:4%;top:21%;display:flex;gap:1.3em;z-index:2}
+.scene4 .layers4 button{position:static;transform:none;font-size:clamp(13px,1.12cqw,21px);border-radius:0;padding:0 0 3px}
+.scene4 .layers4 button:after{display:none}
+.scene4 .layers4 button[aria-pressed=true]{border-bottom:1px solid;color:#ffe3a6;box-shadow:none;background:none}
+.mask4{position:absolute;inset:0;pointer-events:none;background:url('../../三屏渲染/03船舱.png') center/100% 100%;z-index:-1}
+#s3 .scene4:has(.mask4:not([hidden])) img{filter:brightness(.55);z-index:-2}
+.scene4 .card4{max-height:70%;overflow:auto}
+#s3 .scene4[data-hour="2"]:before{background:linear-gradient(var(--sea),transparent);height:14%;pointer-events:none}
+#s3 .scene4[data-hour="2"] .rail{border-color:#f1d499}
+#s3 .scene4[data-hour="2"]:after{background:#385882}
+#s1 .geo4{margin:auto}
+.illustrated>.dataBars{display:grid;min-height:0!important;padding:38px 0 55px}
+.illustrated>.scene4{max-width:100%}
+.illustrated#livelihood{padding:0;background:var(--sea);scroll-margin-top:68px}
+.illustrated#s11 .scene4 .action{margin:0}
+.illustrated#s11>.shelf,.illustrated#s11>footer{display:none}
+#s11.illustrated{min-height:0}
+#s11 .scene4{width:min(100%,calc((100dvh - 68px)*1.776))}
+#s11 .scene4 .action:hover{background:#ffefca22}
+.months4{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+#livelihood .label4{white-space:normal;min-width:14em;max-width:35%}
+.scene4 .card4 button{cursor:pointer}
+.illustrated .scene4 img{user-select:none}
+#livelihood .scene4{clip-path:inset(5% 0 0)}
+#livelihood .scene4:before{height:5%}
+#s11.illustrated{min-height:calc(100dvh - 68px);background:var(--sea);display:grid;place-items:center}
+#s11 .scene4 .action{top:92% !important}
+#s0 .scene4 .action{z-index:3}
+#livelihood .scene4 button[aria-label="1 月"]:before{content:"1月";position:absolute;left:50%;top:0;transform:translate(-50%,-25%);font-size:2cqw;color:#fff0d2;line-height:1;white-space:nowrap;background:#507db8;padding:0 .35em}
+#livelihood .scene4 button[aria-label="1 月"]{z-index:2}
+#livelihood.illustrated .scene4{clip-path:none}
+#livelihood.illustrated .scene4:before{height:5.1%}
+#livelihood .scene4 button[aria-label="1 月"]:before{display:none}
+html.landing main article.illustrated:not(#s0){display:none}
