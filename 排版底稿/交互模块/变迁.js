@@ -77,8 +77,8 @@ document.querySelector('.shoreLife').before(end)
 ;(()=>{
 const press='https://gxbh.wenming.cn/muban/jiaodiantu/201809/'
 const plates=[
- [press+'W020180927537117722948.jpg','北海 · 收获　谭瑞军摄｜2018 年刊载'],
- [press+'W020180927537117665768.jpg','外沙岛内港 · 马斌摄｜2018 年刊载'],
+ ['交互模块/W020180927537117722948.jpg','北海 · 收获　谭瑞军摄｜2018 年刊载'],
+ ['交互模块/W020180927537117665768.jpg','外沙岛内港 · 马斌摄｜2018 年刊载'],
  ['https://paper.people.com.cn/rmrbhwb/res/2019-06/12/12/rmrbhwb2019061212p32_b.jpg','银滩疍家小镇夜景｜2019 年刊载']]
 document.querySelectorAll('.settle .years>div').forEach((d,i)=>{
  const [url,caption]=plates[i],link=document.createElement('a')
